@@ -308,6 +308,8 @@ Authors: [Thanh Trung Le](https://thanhtbt.github.io/), Karim Abed-Meraim, Nguye
 
 * **TT-ROTC**: "Robust Streaming Tensor Train Completion for Dynamic Space-based Spectrum Situation Map Construction", in **IEEE ICC**, 2026, [Paper](https://ieeexplore.ieee.org/abstract/document/11587379/)
 
+* **OTT**: "Incremental tensor-train decomposition for real-time analysis of high-dimensional infrastructure data", in **Knowl.-based Syst.**, 2026, [Paper](https://www.sciencedirect.com/science/article/pii/S0950705126014644)
+
 ## 📚 [Dynamic Tensor Analysis Under Tensor-Ring Format](#content) 
 
 * "Multi-Aspect Streaming Tensor Ring Completion for Dynamic Incremental Data", in **IEEE Signal Process. Lett.**, 2022, [Paper](https://ieeexplore.ieee.org/abstract/document/9996547)
