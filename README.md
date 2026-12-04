@@ -302,13 +302,15 @@ Authors: [Thanh Trung Le](https://thanhtbt.github.io/), Karim Abed-Meraim, Nguye
 
 * **BOATT**: "BOATT: UNIFIED BAYESIAN ONLINE TRACKING AND ADAPTATION FOR DYNAMIC TENSOR STREAMS", in **IEEE ICASSP**, 2026.
 
-* "Incremental Tensor-Train Compression from Streaming TT-Formatted Data: Applications to Reduced-Order Modeling", in ArXiv, 2026, [Paper](https://arxiv.org/abs/2606.26900)
+* **LR-iTT**: "Incremental Tensor-Train Compression from Streaming TT-Formatted Data: Applications to Reduced-Order Modeling", in ArXiv, 2026, [Paper](https://arxiv.org/abs/2606.26900)
 
 * **Online TT-ALS**: "Online TT-ALS for Streaming Tensor Decomposition with Incremental Orthogonalization", in ArXiv, 2026, [Paper](https://arxiv.org/abs/2606.31061), [Julia Code](https://github.com/hirokin0919/Online-TT-ALS)
 
 * **TT-ROTC**: "Robust Streaming Tensor Train Completion for Dynamic Space-based Spectrum Situation Map Construction", in **IEEE ICC**, 2026, [Paper](https://ieeexplore.ieee.org/abstract/document/11587379/)
 
 * **OTT**: "Incremental tensor-train decomposition for real-time analysis of high-dimensional infrastructure data", in **Knowl.-based Syst.**, 2026, [Paper](https://www.sciencedirect.com/science/article/pii/S0950705126014644)
+  
+* **sTT-DMD**: "Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition", in ArXiv, 2026, [Paper](https://arxiv.org/pdf/2511.03598)
 
 ## 📚 [Dynamic Tensor Analysis Under Tensor-Ring Format](#content) 
 
