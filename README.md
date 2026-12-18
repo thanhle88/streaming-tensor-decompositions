@@ -123,6 +123,8 @@ Authors: [Thanh Trung Le](https://thanhtbt.github.io/), Karim Abed-Meraim, Nguye
   
 * **T-MUST**: "Robust online tensor completion for IoT streaming data recovery", in **IEEE Trans. Neural Netw. Learn. Syst.**, 2022, [Paper](https://ieeexplore.ieee.org/abstract/document/9758937)
 
+* **DAWU**: "An Density-Aware Adaptive Windowing Updating Method for Real-Time Streaming Tensor Completion", in **2026 IEEE Cyber Science and Technology Congress**, 2026, [Paper](https://ieeexplore.ieee.org/document/11824473)
+
 ### [Bayesian Inference Methods](#content) 
 
 * **POST**: "Probabilistic streaming tensor decomposition", in **IEEE ICDM**, 2018,  [Paper](https://ieeexplore.ieee.org/abstract/document/8594834), [PDF](https://users.cs.utah.edu/~zhe/pdf/POST.pdf), [Code](https://github.com/yishuaidu/POST)
